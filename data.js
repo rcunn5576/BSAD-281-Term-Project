@@ -11,16 +11,18 @@
 // ============================================================
 
 const STARTUP = {
-  name: "YourStartup",
-  tagline: "One sentence that says what your startup does.",
-  pitch: "Who is your customer, what problem do they have, and why is your solution better than what they use today?"
+  name: "SupplyNorth",
+  tagline: "A simpler way to get things to and from the North.",
+  pitch: "SupplyNorth is a centralized marketplace where northern residents can discover travel offers for transporting items between northern communities and southern provinces. It aims to make finding and comparing offers easier than relying on scattered social media posts."
 };
 
 const LISTINGS = [
-  { id: 1, name: "Sample listing A", category: "Category 1", description: "A short description of this item." },
-  { id: 2, name: "Sample listing B", category: "Category 2", description: "A short description of this item." },
-  { id: 3, name: "Sample listing C", category: "Category 1", description: "A short description of this item." },
-  { id: 4, name: "Sample listing D", category: "Category 3", description: "A short description of this item." },
-  { id: 5, name: "Sample listing E", category: "Category 2", description: "A short description of this item." },
-  { id: 6, name: "Sample listing F", category: "Category 3", description: "A short description of this item." }
+  { id: 1, name: "Yellowknife to Edmonton", category: "Southbound travel", description: "Fictional example: room for one small, securely packed parcel; handoff details would be arranged directly." },
+  { id: 2, name: "Edmonton to Yellowknife", category: "Northbound travel", description: "Fictional example: could pick up a prepaid store order in Edmonton and bring it north, subject to size limits." },
+  { id: 3, name: "Yellowknife to Calgary", category: "Southbound travel", description: "Fictional example: space for a suitcase-sized item traveling south; exact timing would need to be confirmed." },
+  { id: 4, name: "Calgary to Yellowknife", category: "Northbound travel", description: "Fictional example: room for a small parcel or personal items on a trip north." },
+  { id: 5, name: "Yellowknife to Edmonton", category: "Southbound travel", description: "Fictional example: traveler may carry documents or other lightweight items south; no restricted items." },
+  { id: 6, name: "Edmonton to Yellowknife", category: "Northbound travel", description: "Fictional example: could bring north a compact household essential purchased in Edmonton." },
+  { id: 7, name: "Yellowknife to Calgary", category: "Southbound travel", description: "Fictional example: space for a small box heading south; item dimensions and handoff would need agreement." },
+  { id: 8, name: "Calgary to Yellowknife", category: "Northbound travel", description: "Fictional example: could collect a prepaid, compact order in Calgary and bring it north." }
 ];
