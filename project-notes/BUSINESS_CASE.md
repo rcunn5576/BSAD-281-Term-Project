@@ -4,36 +4,37 @@ Your prototype shows *what* the product looks like. This document explains *why*
 
 ## 1. The idea
 
-- **Customer:** Who exactly is it for?
-- **Problem:** What problem do they have today, and how do they solve it now?
-- **Solution:** What does your product do differently or better?
-- **Revenue:** How does the company make money?
+SupplyNorth offers a safe and organized platform for northern residents who are travelling south or seeking deliveries to connect. This is an especially important service due to limited local product selection and high shipping costs in the North. The initial target audience would likely consist of only Yellowknife residents, with the possibility of growing all over northern Canada.
+Many residents rely on untargeted social media posts requesting anyone heading or coming from down south to deliver goods. Often, these posts do not gain a lot of traction because they are not being seen by the right people.
+SupplyNorth creates a more organized platform for people both seeking and offering these services to connect in one place. SupplyNorth would also require user verification for all travellers, reducing the risk of scams.
+A transaction would take place any time a successful delivery request was completed. Any time there is a transaction between a resident and a traveller, similar to Uber or DoorDash, SupplyNorth would take a small percentage of the transaction. This is how SupplyNorth would generate revenue. 
 
 ## 2. Where IT creates value
 
-Which parts of the value chain does your product change, and how? Which course concepts apply (e.g. scale, distribution channels, differentiation, data, switching costs)?
+SupplyNorth alters the value chain through marketing, sales, and operations. Before SupplyNorth, travellers relied on Facebook or Instagram posts as a primary distribution channel for their services reaching potential customers. Now, with SupplyNorth, travellers and residents have a much more organized and targeted platform where they can connect and discuss deliveries. Before, customers had to manually seek out travellers willing to provide what they were looking for. SupplyNorth allows for a more simplistic process, where the customer can actually view and compare different options. All of these factors make it much easier to arrange a transaction, while also improving operational efficiency. SupplyNorth achieves differentiation by offering features that standard social media posts do not. Organized listings allow users to find the service they need more quickly and traveller verification minimizes the opportunity for scams to take place. Moreover, SupplyNorth could also benefit from economies of scale if it expands throughout the North, opening up to more than just the residents of Yellowknife. More deliveries occurring means that the cost of maintaining and running the platform could be spread across far more transactions.
 
 ## 3. Network effects
 
-Does your product get more valuable as more people use it?
-
-- Is it a **one-sided** or **two-sided** market? Who are the sides?
-- Where does the extra value come from as the network grows?
-- How would you solve the "empty network" problem at launch?
-- Point to the part of your prototype that shows this.
+SupplyNorth is built around network effects. The more travellers there are increases the possibility for deliveries, and the more residents seeking these deliveries allows for a greater opportunity for travellers to make money.
+SupplyNorth is a two sided market. It consists of travellers and residents. The travellers would be anyone travelling between Yellowknife and the south, willing to deliver goods between two locations. The residents are esentially the customers. They are the people who are seeking out the delivery services.
+As the network grows, the value greatly increases. Both travellers and customers rely on each other for their own personal gain. The more travellers, the better it is for customers as it creates a wider variety of delivery options, and the more customers the better it is for travellers as there are more opportunities to make money. When both sides of this two sided market grow, different customer-traveller combinations and connections can be made, benefiting both groups.
+Like any startup business that relies on network effects, the biggest challenge SupplyNorth would face in the beginning is the empty network problem. Without having any travellers offering deliveries, customers would have little incentive to join, and vice versa. To overcome this, SupplyNorth could recruit travellers who have already tried posting on social media and waive commission fees to promote early participation. Although these specific strategies are not shown in the prototype, the network effects page demonstrates the importance of overcoming the empty network issue. It shows how SupplyNorth can become increasingly more important to both sides of the market as it grows.
 
 ## 4. Can it be copied? (the moat question)
 
 Anyone in this class could rebuild your website in a weekend with the same AI tool. So the code is **not** your competitive advantage.
 
-- What about your business is **valuable, rare, hard to imitate and well-organized** (VRIN)?
-- What would a competitor with a bigger budget need to copy you, and how long would it take?
-- Which of your advantages get *stronger* over time (data, network, brand, switching costs)?
+- SupplyNorth's competitive advantage would not necessarily come from the website itself, but rather from its established network and understanding of Northern communities. An established network serving a Northern community is considerable rare. Due to the small populations in the North and the relatively close community aspect, word of mouth is very important when it comes to establishing a business. SupplyNorth being the first recognized business offering this service in the North means it would be extremely difficult for another business offering the same service to take over.
+- A competitor with a much larger budget could likely replicate some of SupplyNorth's technological aspects. However, copying it's loyal customers, brand reputation, user trust would be very difficult, especially in Northern Communities. Unlike larger, more populated regions, where many different competitors can make their way into the market and exist together, a competitor would likely struggle to make a name for itself in the North. This is especially true if the already existing company has gained the trust and respect of residents. Although the website could be replicated fairly quickly, building those relationships that are crucial to the success of a Northern business would take many years. Many of SupplyNorth's competitive advantages could become stronger over time. As more residents and travellers join, network effects would make the platform more valuable and harder for competitors to attract existing users. Over time, SupplyNorth would gain valuable data regarding popular travel routes and customer preferences, allowing it to improve its services. Brand reputation would strengthen through successful deliveries, positive experiences and recommendations. Additionally, if SupplyNorth incorporated some sort of ratings/reviews for deliveries, travellers could gain a good reputation themselves. This would create a switching cost because moving to a whole new platform would mean losing that reputation. To maintain these competitive advantages, SupplyNorth would have to ensure that all of it's resources organized. This could be achieved through customer support, traveller verification, and regular website maintenance. Properly managing these resources would allow SupplyNorth to retain its users.
+
 
 ## 5. Cloud and operations
 
-What would it take to run this for real? Which parts would you buy as cloud services (SaaS, PaaS, IaaS), and what are the risks of relying on them?
+SupplyNorth would rely on cloud computing to operate as a fully functioning business. PaaS would be a good fit because it would allow SupplyNorth to host its app and manage databases without actually purchasing and maintaining its own servers. This also would be helpful if the user base grows beyond just Yellowknife. SupplyNorth could also utilize SaaS for payment services and customer support.
+A real version of SupplyNorth would require additional features, including secure payment, traveller verification, and a database to store customer verification.
+Relying on cloud computing could bring forward certain risks too. If the cloud provider experienced an outage, users could lose access to the platform; just like what happened with StFX's Moodle page a couple of weeks ago. Also, if the cloud provider increased its prices, this could reduce SupplyNorth's profitability. To minimize these risks, SupplyNorth could regularly back up its data and have a plan for switching providers if needed.
 
 ## 6. Risks and ethics
 
-What could go wrong — for your customers, their data, or society? What would you do about it?
+If SupplyNorth were to become a fully functioning company, it could face many potential risks. One major concern would be travellers unknowingly transporting illegal goods. This could put travellers in danger or at risk of legal consequenses. To ensure this does not happen, SupplyNorth could establish strict guidlines on prohibited items and make it a policy that the items being transported must be disclosed. Scams are another issue that SupplyNorth may face. Customers could pay for incomplete deliveries or travellers might not be properly paid. User verification would work to greatly reduce this risk. Lastly, damaged or lost goods is definetly a possibility. This could result in financial losses for customers. SupplyNorth could address this buy offering optional delivery insurance for an additional fee. This would establish policies to ensure that both travellers and customers are treated fairly.
+Ai use: I used co pilot to help with building the code and ChatGPT to help with some questions I had about the instructions, as well as look over my writing for spelling mistakes or gramatical errors. All wording and reasoning is my own.
